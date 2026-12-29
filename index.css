@@ -206,3 +206,43 @@ footer a:hover {
 .app-note p:last-child {
   margin-bottom: 0;
 }
+
+.home-copy {
+  max-width: 520px;
+  margin-top: 2.5rem;
+  line-height: 1.6;
+}
+
+.home-copy h2 {
+  font-size: 1.17em;
+  margin: 1.5rem 0 0.35rem;
+}
+
+.home-copy ul {
+  padding-left: 1.25rem;
+}
+
+.home-copy a {
+  color: inherit;
+  text-decoration-color: #c4c4c4;
+  text-underline-offset: 3px;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  margin-bottom: 1.1rem;
+}
+
+.post main table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+.post main th,
+.post main td {
+  padding: 0.55rem 0.6rem 0.55rem 0;
+  border-bottom: 1px solid #e6e6e6;
+  vertical-align: top;
+}
