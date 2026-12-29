@@ -3,24 +3,25 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>How to Set Hourly Reminders on an iPhone - Hourlybird</title>
+    <title>How to Set an Hourly Reminder or Alarm on iPhone</title>
     <link rel="icon" type="image/png" href="/fav.png" />
     <link rel="apple-touch-icon" href="/appstore1024.png" />
     <meta
       name="description"
-      content="The iPhone can repeat a reminder every hour, but the setting stays hidden until you set a time first. Here is every method that works, with its quirks."
+      content="In Reminders, set a time first, then choose Repeat and Hourly. The Clock app cannot repeat an alarm every hour. Steps for each method that works."
     />
+    <meta name="apple-itunes-app" content="app-id=6758052704" />
     <link
       rel="canonical"
       href="https://hourlybird.com/blog/how-to-set-hourly-reminders-on-iphone"
     />
     <meta
       property="og:title"
-      content="How to Set Hourly Reminders on an iPhone"
+      content="How to Set an Hourly Reminder or Alarm on iPhone"
     />
     <meta
       property="og:description"
-      content="The iPhone can repeat a reminder every hour, but the setting stays hidden until you set a time first. Here is every method that works, with its quirks."
+      content="In Reminders, set a time first, then choose Repeat and Hourly. The Clock app cannot repeat an alarm every hour. Steps for each method that works."
     />
     <meta
       property="og:url"
@@ -32,18 +33,18 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="How to Set Hourly Reminders on an iPhone"
+      content="How to Set an Hourly Reminder or Alarm on iPhone"
     />
     <meta name="twitter:image" content="https://hourlybird.com/social.png" />
-    <link rel="stylesheet" href="/index.css?v=3" />
+    <link rel="stylesheet" href="/index.css?v=6" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
-        "headline": "How to set hourly reminders on an iPhone",
-        "description": "The iPhone can repeat a reminder every hour, but the setting stays hidden until you set a time first. Every method that works, with its quirks.",
+        "headline": "How to set an hourly reminder or alarm on an iPhone",
+        "description": "In Reminders, set a time first, then choose Repeat and Hourly. The Clock app cannot repeat an alarm every hour. Steps for each method that works.",
         "datePublished": "2026-07-02",
-        "dateModified": "2026-07-02",
+        "dateModified": "2026-12-29",
         "url": "https://hourlybird.com/blog/how-to-set-hourly-reminders-on-iphone",
         "mainEntityOfPage": "https://hourlybird.com/blog/how-to-set-hourly-reminders-on-iphone",
         "image": "https://hourlybird.com/social.png",
@@ -60,12 +61,34 @@
     </script>
   </head>
   <body class="post">
+    <nav class="site-nav" aria-label="Site">
+      <a class="site-name" href="/"
+        ><img src="/fav.png" alt="" width="28" height="28" />Hourlybird</a
+      >
+      <a href="/blog/">Blog</a>
+      <a class="nav-badge" href="https://apps.apple.com/app/hourlybird/id6758052704"
+        ><img src="/ios-appstore.svg" alt="Download Hourlybird for iPhone on the App Store" width="120" height="40"
+      /></a>
+    </nav>
+    <figure class="cover">
+      <img src="/covers/red-fuji.webp" alt="South Wind, Clear Sky, by Katsushika Hokusai" width="1260" height="424" />
+      <figcaption>
+        <a href="https://www.metmuseum.org/art/collection/search/55736"><cite>South Wind, Clear Sky</cite></a>, Katsushika Hokusai, ca. 1830–32. The Met, public domain.
+      </figcaption>
+    </figure>
     <header>
-      <a class="brand-link" href="/">Hourlybird</a>
-      <h1>How to set hourly reminders on an iPhone</h1>
-      <p class="post-meta">Gautham Shankar · July 2026</p>
+      <h1>How to set an hourly reminder or alarm on an iPhone</h1>
+      <p class="post-meta">Gautham Shankar · Updated December 2026</p>
     </header>
     <main>
+      <p class="answer">
+        <strong>The short answer:</strong> open Reminders, create a reminder,
+        tap its info button, set a time, then tap Repeat and choose Hourly. The
+        Clock app has no hourly repeat, so an hourly alarm there means one alarm for each hour. If you would rather hear a sound than tick
+        off a task, a chime app such as
+        <a href="https://apps.apple.com/app/hourlybird/id6758052704">Hourlybird</a>
+        (Hourly Bird Chime on the App Store), which I make, does that.
+      </p>
       <p>
         For an embarrassingly long time I believed the iPhone could not repeat
         a reminder every hour. I searched the Clock app, gave up, and blamed
@@ -105,12 +128,18 @@
         step for you, which makes this the least annoying method Apple offers.
       </p>
 
-      <h2>The Clock app is the wrong tool</h2>
+      <h2>Setting an hourly alarm in the Clock app</h2>
       <p>
         Alarms only ring at fixed times, so an hourly setup means creating one
         alarm for every waking hour. Twelve alarms, twelve labels, and when a
-        meeting starts you get to switch them off one by one. I tried this
-        once. Once.
+        meeting starts you get to switch them off one by one. I tried this once. Once.
+      </p>
+      <p>
+        What alarms do have is volume: they sound even in Silent mode. If that
+        is the reason you wanted one, since iOS 26.2 a reminder can be marked
+        Urgent, under Date &amp; Time in its info screen, and Apple says it
+        then sounds like an alarm even when the phone is silenced. It needs
+        iCloud Reminders set up first.
       </p>
 
       <h2>Shortcuts, for the determined</h2>
@@ -134,13 +163,15 @@
       <h2>Why I ended up building an app for this</h2>
       <div class="app-note">
         <p>
-          Hourlybird exists because I wanted the reminder without the task. It
-          plays a short bird chime on the hour, handles hydration and
-          stretching reminders, and has a pause button for meetings. Nothing
+          Hourlybird exists because I wanted the reminder without the task. It plays a short bird chime on the hour, lets you attach a note such as "drink water" or "stretch" to any hour, and has a pause button for meetings. Nothing
           ever piles up in an overdue list, because there is no list.
           <a href="https://apps.apple.com/app/hourlybird/id6758052704"
             >It is free on the App Store</a
-          >. I made it, so weigh this paragraph accordingly.
+          >, with a one-time purchase for more birds. I made it, so weigh this
+          paragraph accordingly, or look at
+          <a href="/blog/best-hourly-chime-apps-for-iphone"
+            >how it compares with the other hourly chime apps</a
+          >.
         </p>
       </div>
       <p>
@@ -148,11 +179,26 @@
         The point is the half second after it, when you look up from whatever
         had swallowed you and decide what the next hour is for.
       </p>
+      <aside class="app-card">
+        <img src="/icon-225.webp" alt="" width="72" height="72" loading="lazy" />
+        <div>
+          <p class="app-card-title">Hourlybird for iPhone</p>
+          <p>A short birdsong on the hour, only in the hours you choose. Free, with a one-time purchase for more birds.</p>
+        </div>
+        <a class="app-button" href="https://apps.apple.com/app/hourlybird/id6758052704">Get the iPhone app</a>
+      </aside>
+      <section class="related">
+        <h2>Keep reading</h2>
+        <div>
+          <a href="/blog/make-your-iphone-chime-every-hour"><img src="/covers/vesper-bell-small.webp" alt="" width="64" height="64" loading="lazy" /><span>How to make your iPhone chime every hour</span></a>
+          <a href="/blog/water-reminder-iphone"><img src="/covers/great-wave-small.webp" alt="" width="64" height="64" loading="lazy" /><span>How to set a water reminder on iPhone that sticks</span></a>
+        </div>
+      </section>
     </main>
     <footer>
       <div class="footer-content">
         <a href="/">Home</a>
-        <a href="/blog">Blog</a>
+        <a href="/blog/">Blog</a>
         <a href="/contact-us">Contact us</a>
       </div>
     </footer>
