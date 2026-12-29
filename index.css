@@ -304,6 +304,35 @@ body.post {
   white-space: nowrap;
 }
 
+.cover {
+  width: 100%;
+  max-width: 1060px;
+}
+
+.cover img {
+  display: block;
+  width: 100%;
+  height: clamp(150px, 26vw, 280px);
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.cover figcaption {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  text-align: right;
+}
+
+.cover a {
+  color: inherit;
+}
+
+.post-row img,
+.related img {
+  border-radius: 10px;
+}
+
 .post header {
   align-items: flex-start;
   gap: 0.75rem;
