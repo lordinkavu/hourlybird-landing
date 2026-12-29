@@ -295,12 +295,19 @@ body.post {
   border-radius: 25%;
 }
 
-.site-nav .nav-cta {
-  padding: 0.45rem 0.9rem;
+.nav-badge img {
+  display: block;
+}
+
+.post main .app-button {
+  padding: 0.6rem 1rem;
   border-radius: 999px;
   background: #ffd23f;
   color: #000;
+  font-size: 0.95rem;
   font-weight: 600;
+  text-align: center;
+  text-decoration: none;
   white-space: nowrap;
 }
 
@@ -432,10 +439,6 @@ body.post {
   font-size: 1.2rem;
 }
 
-.app-card a img {
-  display: block;
-}
-
 .post main .related h2 {
   font-size: 1.3rem;
 }
@@ -479,6 +482,10 @@ body.post {
 }
 
 @media (max-width: 560px) {
+  .site-nav {
+    gap: 0.8rem;
+  }
+
   .post main {
     font-size: 1.0625rem;
   }
@@ -503,5 +510,15 @@ body.post {
   .post-row img {
     width: 64px;
     height: 64px;
+  }
+}
+
+@media (max-width: 350px) {
+  .site-nav {
+    gap: 0.5rem;
+  }
+
+  .site-name img {
+    display: none;
   }
 }
